@@ -1,6 +1,6 @@
 import os
 
-ENTRY = "After 47 refactors, every variable gave up and renamed itself data2, because it was the only name left that no one had ever argued about."
+ENTRY = "After 47 refactors, every variable gave up and renamed itself data2, the one name nobody had ever argued about."
 
 
 def main():
