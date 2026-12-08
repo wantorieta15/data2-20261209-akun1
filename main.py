@@ -1,11 +1,15 @@
 import os
 
-ENTRY = "After 47 refactors, every variable gave up and renamed itself data2, the one name nobody had ever argued about."
+ENTRY = (
+    "After 47 refactors, every variable gave "
+    "up and renamed itself data2, "
+    "the one name nobody had ever "
+    "argued about."
+)
 
 
 def main():
-    out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output"
-    os.makedirs(out_dir, exist_ok=True)
+    out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", ".")
     path = os.path.join(out_dir, "entry.txt")
     with open(path, "w", encoding="utf-8") as f:
         f.write(ENTRY)
